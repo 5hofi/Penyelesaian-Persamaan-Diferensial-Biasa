@@ -1,0 +1,17 @@
+def f(x, y):
+    return x + y - x*y
+
+x = 0.0
+y = 1.0
+h = 0.1
+nilai_acuan = 1.104817
+
+y1 = y + h * f(x, y)
+
+hasil = f(x, y)
+
+galat = abs(nilai_acuan - y1)
+
+print("=== HASIL MENGGUNAKAN METODE EULAR === ")
+print(f"Nilai y1 = {y1:.6f}")
+print(f"Nilai Galat = {galat:.6f}")
